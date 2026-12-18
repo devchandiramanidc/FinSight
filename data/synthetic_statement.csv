@@ -1,0 +1,59 @@
+Date,Description,Amount,Type,Category,Account
+2026-07-01,TechCorp Monthly Salary,120000.00,credit,Salary & Wages,HDFC Salary A/c
+2026-07-02,House Rent Payment,28000.00,debit,Rent & Housing,HDFC Salary A/c
+2026-07-03,Blinkit Instant Groceries,1450.00,debit,Groceries,ICICI Credit Card
+2026-07-04,Indian Oil Petrol Bunk,2200.00,debit,Transportation & Fuel,ICICI Credit Card
+2026-07-05,Netflix Monthly Subscription,499.00,debit,Entertainment & Leisure,ICICI Credit Card
+2026-07-07,Swiggy Gourmet Dinner,860.00,debit,Dining & Restaurants,ICICI Credit Card
+2026-07-10,Bescom Electricity Bill,1740.00,debit,Utilities & Bills,HDFC Salary A/c
+2026-07-12,Dmart Monthly Staples,6400.00,debit,Groceries,HDFC Salary A/c
+2026-07-14,Airtel Broadband Fiber,999.00,debit,Utilities & Bills,ICICI Credit Card
+2026-07-15,Freelance UI Consulting,35000.00,credit,Freelance & Consulting,HDFC Salary A/c
+2026-07-18,Apollo Pharmacy Medicines,620.00,debit,Healthcare & Medical,ICICI Credit Card
+2026-07-20,Zomato Food Delivery,540.00,debit,Dining & Restaurants,ICICI Credit Card
+2026-07-22,Amazon Shopping Clothes,3499.00,debit,Shopping & Retail,ICICI Credit Card
+2026-07-25,Uber Office Commute,420.00,debit,Transportation & Fuel,ICICI Credit Card
+2026-07-28,Spotify Music Premium,119.00,debit,Entertainment & Leisure,ICICI Credit Card
+2026-07-30,Mutual Fund SIP Zerodha,15000.00,debit,Investments & Dividends,HDFC Salary A/c
+
+2026-08-01,TechCorp Monthly Salary,120000.00,credit,Salary & Wages,HDFC Salary A/c
+2026-08-02,House Rent Payment,28000.00,debit,Rent & Housing,HDFC Salary A/c
+2026-08-03,Zepto Groceries Order,1120.00,debit,Groceries,ICICI Credit Card
+2026-08-05,Netflix Monthly Subscription,499.00,debit,Entertainment & Leisure,ICICI Credit Card
+2026-08-06,Indian Oil Petrol Bunk,2400.00,debit,Transportation & Fuel,ICICI Credit Card
+2026-08-08,Swiggy Food Delivery,920.00,debit,Dining & Restaurants,ICICI Credit Card
+2026-08-11,Bescom Electricity Bill,1820.00,debit,Utilities & Bills,HDFC Salary A/c
+2026-08-13,BigBasket Monthly Order,5800.00,debit,Groceries,HDFC Salary A/c
+2026-08-14,Airtel Broadband Fiber,999.00,debit,Utilities & Bills,ICICI Credit Card
+2026-08-16,Freelance Web Development,42000.00,credit,Freelance & Consulting,HDFC Salary A/c
+2026-08-18,Starbucks Coffee,450.00,debit,Dining & Restaurants,ICICI Credit Card
+2026-08-20,Croma Electronics Store,48500.00,debit,Shopping & Retail,ICICI Credit Card
+2026-08-24,Uber Ride City Center,380.00,debit,Transportation & Fuel,ICICI Credit Card
+2026-08-28,Spotify Music Premium,119.00,debit,Entertainment & Leisure,ICICI Credit Card
+2026-08-30,Mutual Fund SIP Zerodha,15000.00,debit,Investments & Dividends,HDFC Salary A/c
+
+2026-09-01,TechCorp Monthly Salary,120000.00,credit,Salary & Wages,HDFC Salary A/c
+2026-09-02,House Rent Payment,28000.00,debit,Rent & Housing,HDFC Salary A/c
+2026-09-03,Blinkit Instant Groceries,1680.00,debit,Groceries,ICICI Credit Card
+2026-09-05,Netflix Monthly Subscription,499.00,debit,Entertainment & Leisure,ICICI Credit Card
+2026-09-07,Indian Oil Petrol Bunk,2350.00,debit,Transportation & Fuel,ICICI Credit Card
+2026-09-09,McDonalds Family Feast,1240.00,debit,Dining & Restaurants,ICICI Credit Card
+2026-09-12,Bescom Electricity Bill,1690.00,debit,Utilities & Bills,HDFC Salary A/c
+2026-09-14,Airtel Broadband Fiber,999.00,debit,Utilities & Bills,ICICI Credit Card
+2026-09-15,Dmart Supermarket,6200.00,debit,Groceries,HDFC Salary A/c
+2026-09-19,Medplus Health Diagnostic,1500.00,debit,Healthcare & Medical,ICICI Credit Card
+2026-09-22,Zara Festive Clothing,5800.00,debit,Shopping & Retail,ICICI Credit Card
+2026-09-25,Uber Intercity Cab,1200.00,debit,Transportation & Fuel,ICICI Credit Card
+2026-09-28,Spotify Music Premium,119.00,debit,Entertainment & Leisure,ICICI Credit Card
+2026-09-30,Mutual Fund SIP Zerodha,15000.00,debit,Investments & Dividends,HDFC Salary A/c
+
+2026-10-01,TechCorp Monthly Salary,125000.00,credit,Salary & Wages,HDFC Salary A/c
+2026-10-02,House Rent Payment,28000.00,debit,Rent & Housing,HDFC Salary A/c
+2026-10-03,Instamart Groceries,980.00,debit,Groceries,ICICI Credit Card
+2026-10-05,Netflix Monthly Subscription,499.00,debit,Entertainment & Leisure,ICICI Credit Card
+2026-10-06,Indian Oil Petrol Bunk,2500.00,debit,Transportation & Fuel,ICICI Credit Card
+2026-10-08,Swiggy Weekend Lunch,1150.00,debit,Dining & Restaurants,ICICI Credit Card
+2026-10-10,Bescom Electricity Bill,1890.00,debit,Utilities & Bills,HDFC Salary A/c
+2026-10-12,Dmart Supermarket,7100.00,debit,Groceries,HDFC Salary A/c
+2026-10-14,Airtel Broadband Fiber,999.00,debit,Utilities & Bills,ICICI Credit Card
+2026-10-15,Consulting Performance Bonus,25000.00,credit,Freelance & Consulting,HDFC Salary A/c
